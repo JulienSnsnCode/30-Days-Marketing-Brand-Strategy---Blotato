@@ -1,0 +1,22 @@
+# Secrets
+.env
+references/.env
+*.env.local
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Claude Code local overrides
+.claude/settings.local.json
